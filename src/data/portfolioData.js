@@ -12,7 +12,7 @@ export const personalInfo = {
 export const skillsList = [
   { category: "Frontend", items: ["Java Swing", "Figma", "UI/UX Design", "HTML", "CSS"] },
   { category: "Backend & Database", items: ["Java", "MySQL", "Firebase"] },
-  { category: "Tools & Deployment", items: ["Git", "GitHub", "IntelliJ IDEA", "Visual Studio Code", "Figma"] },
+  { category: "Tools & Deployment", items: ["Git", "GitHub", "IntelliJ IDEA", "Visual Studio Code", "Vercel"] },
 ];
 
 export const projectsList = [
